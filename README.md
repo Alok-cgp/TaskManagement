@@ -15,7 +15,28 @@ This is a premium Task Management application built with the MERN Stack, featuri
 - **Robust Input System**: Redesigned Flexbox architecture to prevent text/icon overlap and ensure perfect alignment.
 - **Responsive Layout**: Fully optimized for mobile, tablet, and desktop viewing.
 
-## 🛠️ Technical Stack
+## � Deployment (Vercel)
+
+This project is optimized for deployment on **Vercel**.
+
+### 1. Backend Deployment
+- Go to Vercel and import your repository.
+- Set the **Root Directory** to `backend`.
+- Add Environment Variables:
+  - `MONGODB_URI`: Your MongoDB Atlas connection string.
+  - `NODE_ENV`: `production`
+- Vercel will automatically use the `vercel.json` in the backend folder.
+
+### 2. Frontend Deployment
+- Create a **new project** on Vercel and import the same repository.
+- Set the **Root Directory** to `frontend`.
+- Add Environment Variables:
+  - `VITE_API_URL`: The URL of your deployed backend (e.g., `https://your-backend.vercel.app/api/tasks`).
+- Vercel will detect the Vite project and deploy it.
+
+---
+
+## 🛠️ Tech Stack
 - **Frontend**: React 18, Vite, Tailwind CSS v4, Lucide React (Icons), Axios.
 - **Backend**: Node.js, Express, Mongoose.
 - **Database**: MongoDB Atlas (Cloud).
